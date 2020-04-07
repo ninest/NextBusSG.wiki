@@ -22,4 +22,4 @@ Before anything is added or removed from the favorites, it goes through confirma
 ### Functions
 - `addToFavorite`
 - `alreadyInFavorites` -> `bool`
-- `getFavorites` -< `List<BusStop>`
+- `getFavorites` -> `List<BusStop>`
