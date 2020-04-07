@@ -4,3 +4,6 @@ Entire icon with white box.
 
 ### `icon-android.png`
 Only the icon, with a transparent border
+
+## Splash
+### `splash.png`
