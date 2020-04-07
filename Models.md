@@ -16,3 +16,14 @@ A list of services that the bus stop serves. This is `String` and not `int` beca
 
 ### `List<List<String>>`: `mrtStations`
 A list of MRT stations near the bus stop.
+
+## Bus Arrival
+### `String`: `service`
+### `String`: `operatorName`
+### `String`: `nextBuses`
+
+## Next Bus
+### `String`: `timeInMinutes`
+### `String`: `load`
+### `String`: `feature`
+### `String`: `type`
